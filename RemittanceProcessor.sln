@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemittanceProcessor.Api", "RemittanceProcessor.Api\RemittanceProcessor.Api.csproj", "{99D6D585-92DF-4427-AB7A-2501F4D73CFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemittanceProcessor.Application", "RemittanceProcessor.Application\RemittanceProcessor.Application.csproj", "{F121E8AE-C5AE-495A-AF55-18DA22C92C3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemittanceProcessor.Domain", "RemittanceProcessor.Domain\RemittanceProcessor.Domain.csproj", "{9C99F369-E01E-47E9-B7EB-79F9568A5CDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemittanceProcessor.Infrastructure", "RemittanceProcessor.Infrastructure\RemittanceProcessor.Infrastructure.csproj", "{A8D1953B-EDCA-40CA-857E-5781946D0715}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemittanceProcessor.Worker", "RemittanceProcessor.Worker\RemittanceProcessor.Worker.csproj", "{6368E3CE-3C54-4043-BFB2-AFB66B001F67}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99D6D585-92DF-4427-AB7A-2501F4D73CFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99D6D585-92DF-4427-AB7A-2501F4D73CFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99D6D585-92DF-4427-AB7A-2501F4D73CFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99D6D585-92DF-4427-AB7A-2501F4D73CFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F121E8AE-C5AE-495A-AF55-18DA22C92C3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F121E8AE-C5AE-495A-AF55-18DA22C92C3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F121E8AE-C5AE-495A-AF55-18DA22C92C3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F121E8AE-C5AE-495A-AF55-18DA22C92C3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C99F369-E01E-47E9-B7EB-79F9568A5CDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C99F369-E01E-47E9-B7EB-79F9568A5CDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C99F369-E01E-47E9-B7EB-79F9568A5CDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C99F369-E01E-47E9-B7EB-79F9568A5CDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8D1953B-EDCA-40CA-857E-5781946D0715}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8D1953B-EDCA-40CA-857E-5781946D0715}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8D1953B-EDCA-40CA-857E-5781946D0715}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8D1953B-EDCA-40CA-857E-5781946D0715}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6368E3CE-3C54-4043-BFB2-AFB66B001F67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6368E3CE-3C54-4043-BFB2-AFB66B001F67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6368E3CE-3C54-4043-BFB2-AFB66B001F67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6368E3CE-3C54-4043-BFB2-AFB66B001F67}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
